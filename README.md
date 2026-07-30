@@ -1,431 +1,494 @@
-# 📚 Caderno Temático - Roadmap para Cyber Security: Fundamentos de Redes de Computadores
+# 📚 Caderno Temático: Fundamentos de Arquitetura de Redes e Protocolos
 
-## 📖 Contexto e Objetivos
-
-### Tema Escolhido
-**Redes de Computadores (Networking)** como base para uma carreira em **Cyber Security**.
-
-### Contexto
-
-A segurança da informação depende diretamente do entendimento sobre como os dispositivos se comunicam. Antes de estudar pentest, análise de vulnerabilidades, SOC, Blue Team ou Red Team, é essencial dominar os fundamentos de redes de computadores.
-
-Este caderno temático foi desenvolvido utilizando o **NotebookLM** como ferramenta de apoio aos estudos, reunindo materiais confiáveis e aplicando engenharia de prompts para consolidar o conhecimento.
-
-### Objetivos
-
-Este estudo possui como objetivos:
-
-- Construir uma base sólida em Redes de Computadores;
-- Compreender protocolos, equipamentos e arquiteturas de rede;
-- Desenvolver uma visão técnica voltada para Segurança da Informação;
-- Criar um roadmap de estudos para ingressar na área de Cyber Security;
-- Produzir materiais reutilizáveis para futuras revisões.
+> Material desenvolvido a partir da análise dos documentos carregados no **NotebookLM**, utilizando exclusivamente as fontes selecionadas para estudo.
 
 ---
 
-# 📚 Curadoria de Fontes
+# Sumário
 
-## Fontes em Texto
-
-### IBM - O que é Networking?
-https://www.ibm.com/br-pt/think/topics/networking
-
-Resumo:
-- Conceitos fundamentais de redes
-- Comunicação entre dispositivos
-- Tipos de redes
-- Benefícios do Networking
+- [1. Contexto e Objetivos](#1-contexto-e-objetivos)
+- [2. Curadoria das Fontes](#2-curadoria-das-fontes)
+- [3. Engenharia de Prompts](#3-engenharia-de-prompts)
+- [4. Miniguia de Estudo](#4-miniguia-de-estudo)
+- [5. Glossário](#5-glossário)
+- [6. Prompts Reutilizáveis](#6-prompts-reutilizáveis)
+- [7. Referências](#7-referências)
 
 ---
 
-### IFPR - Instalador e Reparador de Redes de Computadores (PDF)
+# 1. Contexto e Objetivos
+
+## Contexto
+
+O tema escolhido para este caderno temático foi **Fundamentos de Arquitetura de Redes e Protocolos**.
+
+Os documentos analisados abordam desde os conceitos básicos das redes de computadores até tecnologias modernas utilizadas em ambientes corporativos e computação em nuvem, incluindo modelos de referência (OSI e TCP/IP), dispositivos de rede, protocolos de comunicação, roteamento, virtualização e segurança.
+
+Todo o material foi produzido utilizando como base exclusiva os documentos carregados no NotebookLM, permitindo consolidar os principais conceitos estudados durante a pesquisa.
+
+## Objetivos
+
+Este caderno possui como objetivos:
+
+- Compreender os fundamentos das redes de computadores;
+- Estudar o funcionamento dos modelos OSI e TCP/IP;
+- Entender a função dos principais dispositivos de rede;
+- Identificar aplicações práticas dos protocolos utilizados na Internet;
+- Conhecer boas práticas de infraestrutura e roteamento;
+- Consolidar conhecimentos para estudos futuros em infraestrutura, computação em nuvem e cibersegurança.
+
+---
+
+# 2. Curadoria das Fontes
+
+Todos os documentos abaixo foram selecionados, analisados e enviados ao **NotebookLM**, servindo como base exclusiva para a elaboração deste material.
+
+## 1. Instalador e Reparador de Redes de Computadores (IFPR)
+
+**Tipo:** PDF
+
+**Resumo**
+
+Material técnico abrangente sobre fundamentos de redes, meios físicos, dispositivos, topologias, modelo OSI e TCP/IP.
+
+**Principais tópicos**
+
+- Modelo OSI
+- TCP/IP
+- Cabos
+- Topologias
+- Switches
+- Roteadores
+- LAN, MAN e WAN
+
+**Contribuição**
+
+Forneceu toda a base conceitual utilizada neste estudo.
+
+**Link**
 
 https://ifpr.edu.br/pronatec/wp-content/uploads/sites/46/2012/07/Instalador_e_Reparador_de_Redes_de_Computadores.pdf
 
-Resumo:
-- Topologias
-- Cabeamento
-- Equipamentos
-- Configuração básica
-- Protocolos
+---
+
+## 2. IBM — O que é Rede de Computadores?
+
+**Tipo:** Artigo
+
+**Resumo**
+
+Apresenta os conceitos modernos de redes, computação em nuvem e arquiteturas Cliente-Servidor e P2P.
+
+**Principais tópicos**
+
+- Redes corporativas
+- Computação em nuvem
+- Componentes de rede
+- Arquiteturas
+
+**Contribuição**
+
+Complementou os conceitos tradicionais com aplicações modernas.
 
 ---
 
-### SolarWinds - Network Protocols
+## 3. BGP vs OSPF – Catchpoint
 
-https://www.solarwinds.com/resources/it-glossary/network-protocols
+**Tipo:** Artigo Técnico
 
-Resumo:
-- Protocolos TCP/IP
+**Resumo**
+
+Comparação entre os protocolos de roteamento OSPF e BGP.
+
+**Principais tópicos**
+
+- Roteamento
+- Convergência
+- Escalabilidade
+- Recursos computacionais
+
+**Contribuição**
+
+Auxiliou na compreensão das vantagens e limitações dos protocolos.
+
+---
+
+## 4. VXLAN Networking Documentation
+
+**Tipo:** Documentação Técnica
+
+**Resumo**
+
+Apresenta o funcionamento da virtualização de redes através do VXLAN.
+
+**Principais tópicos**
+
+- VXLAN
+- VLAN
+- Datacenters
+- Virtualização
+
+**Contribuição**
+
+Introduziu conceitos modernos utilizados em ambientes Cloud.
+
+---
+
+## 5. SolarWinds — Network Protocols
+
+**Tipo:** Glossário Técnico
+
+**Resumo**
+
+Documentação sobre protocolos de comunicação utilizados nas redes.
+
+**Principais tópicos**
+
+- TCP
 - UDP
-- DNS
-- DHCP
 - HTTP
-- HTTPS
-- FTP
-- SSH
+- ICMP
+- SNMP
+
+**Contribuição**
+
+Serviu como referência para os protocolos presentes no glossário e nos estudos.
 
 ---
 
-## Fontes em Vídeo
+# 3. Engenharia de Prompts
 
-### Introdução a Redes de Computadores
-https://www.youtube.com/watch?v=Ilk7UXzV_Qc
+Durante o desenvolvimento deste caderno temático utilizei o NotebookLM para sintetizar informações presentes nos documentos enviados.
 
----
+## Perguntas Estratégicas
 
-### Fundamentos de Redes
-https://www.youtube.com/watch?v=p3vaaD9pn9I
-
----
-
-### Modelo OSI e TCP/IP
-https://www.youtube.com/watch?v=J7fI_jH7L84
-
----
-
-### Protocolos de Rede
-https://www.youtube.com/watch?v=5OoX_cRLaNM
+- Qual a diferença entre o Modelo OSI e TCP/IP?
+- Como funciona uma rede LAN?
+- Qual a função de um Switch?
+- Como o OSPF funciona?
+- Quando utilizar BGP?
+- O que é VXLAN?
+- Como funciona o HTTP/3?
+- Qual a diferença entre TCP e UDP?
+- O que é SASE?
+- Como projetar redes escaláveis?
 
 ---
 
-# 🧠 Engenharia de Prompts
+## Prompts Utilizados
 
-Durante o estudo, diferentes estratégias de prompts foram utilizadas para extrair respostas mais completas do NotebookLM.
+### Prompt 1
+
+> Explique de forma simples o Modelo OSI utilizando apenas os documentos enviados.
+
+**Objetivo**
+
+Compreender a estrutura das sete camadas.
+
+**Resultado**
+
+Foi apresentada uma descrição organizada das sete camadas do modelo OSI.
+
+**Fonte**
+
+Instalador e Reparador de Redes de Computadores.
 
 ---
 
-## Prompt 1
+### Prompt 2
 
-> Seja um profissional em Cyber Security que irá me orientar durante toda minha carreira. Quero aprender da forma utilizada por profissionais da área.
+> Qual a diferença entre LAN, MAN e WAN?
 
-### Objetivo
+**Objetivo**
 
-Definir o papel da IA como um mentor técnico.
+Entender a classificação das redes.
+
+**Resultado**
+
+O NotebookLM apresentou exemplos e diferenças de abrangência geográfica.
+
+**Fonte**
+
+IFPR + IBM.
 
 ---
 
-## Prompt 2
+### Prompt 3
 
-> Monte um roadmap completo para que eu consiga entrar na área de Cyber Security começando obrigatoriamente por Redes de Computadores.
+> Compare Hub, Switch e Roteador.
 
-### Resultado
+**Objetivo**
 
-Foi criado um roadmap semelhante ao utilizado por profissionais:
+Entender os dispositivos de rede.
 
-- Networking
-- Sistemas Operacionais
-- Linux
-- Windows
+**Resultado**
+
+Foi apresentada uma comparação entre suas funções e respectivas camadas do modelo OSI.
+
+---
+
+### Prompt 4
+
+> Explique VXLAN e suas vantagens.
+
+**Objetivo**
+
+Estudar virtualização de redes.
+
+**Resultado**
+
+O NotebookLM explicou o encapsulamento, escalabilidade e aplicações em Data Centers.
+
+---
+
+### Prompt 5
+
+> Compare OSPF e BGP.
+
+**Objetivo**
+
+Compreender os protocolos de roteamento.
+
+**Resultado**
+
+Foram apresentadas diferenças de utilização, convergência e escalabilidade.
+
+---
+
+## Troubleshooting (Cicatrizes)
+
+Durante o uso do NotebookLM observei alguns desafios para obter respostas mais precisas.
+
+### Respostas muito amplas
+
+Inicialmente utilizei perguntas como:
+
+> Explique tudo sobre roteamento.
+
+As respostas eram muito extensas.
+
+**Solução**
+
+Passei a fazer perguntas específicas, como:
+
+> Compare OSPF e BGP destacando vantagens e limitações.
+
+---
+
+### Informações distribuídas entre vários documentos
+
+Alguns conceitos estavam divididos em documentos diferentes.
+
+**Solução**
+
+Solicitei ao NotebookLM que combinasse as informações em uma única resposta.
+
+---
+
+### Necessidade de exemplos
+
+Alguns conceitos ficaram muito abstratos.
+
+**Solução**
+
+Passei a incluir nos prompts:
+
+> Utilize exemplos práticos.
+
+Isso tornou as respostas muito mais fáceis de compreender.
+
+---
+
+# 4. Miniguia de Estudo
+
+## Resumo Estruturado
+
+### Fundamentos
+
+- Redes de computadores
+- Topologias
+- Meios físicos
+- Dispositivos
+
+### Modelos
+
+- OSI
 - TCP/IP
-- Segurança de Redes
-- Firewalls
-- Wireshark
-- Active Directory
-- Cloud
-- Pentest
-- Blue Team
-- Red Team
 
----
+### Protocolos
 
-## Prompt 3
+- TCP
+- UDP
+- HTTP/3
+- ICMP
+- SNMP
 
-> Explique Redes de Computadores como se estivesse ensinando alguém que nunca teve contato com tecnologia.
+### Roteamento
 
-### Resultado
+- OSPF
+- BGP
 
-A IA respondeu utilizando exemplos do cotidiano, facilitando o entendimento inicial.
+### Tecnologias Modernas
 
----
-
-## Prompt 4
-
-> Explique agora de forma técnica, como seria cobrado em uma entrevista para Analista de Segurança.
-
-### Resultado
-
-As respostas passaram a incluir:
-
-- protocolos
-- portas
-- equipamentos
-- VLANs
-- roteamento
-- switches
-- firewall
-- CIDR
-- subnetting
-
----
-
-## Prompt 5
-
-> Faça perguntas para testar meu conhecimento após cada assunto estudado.
-
-### Resultado
-
-Foram gerados quizzes e perguntas práticas.
-
----
-
-# ⚠️ Troubleshooting (Cicatrizes)
-
-Durante os testes foram encontradas algumas dificuldades.
-
-## Problema
-
-A IA respondia de forma muito superficial.
-
-### Solução
-
-Adicionar contexto ao prompt.
-
-Exemplo:
-
-❌ Explique Redes.
-
-✔️ Explique Redes de Computadores utilizando exemplos práticos, linguagem técnica e relacionando com Segurança da Informação.
-
----
-
-## Problema
-
-As respostas eram muito longas.
-
-### Solução
-
-Solicitar respostas em tópicos.
-
-Exemplo:
-
-> Responda em tópicos e destaque apenas os conceitos mais importantes.
-
----
-
-## Problema
-
-Os assuntos eram apresentados sem ordem.
-
-### Solução
-
-Solicitar um roadmap.
-
-Exemplo:
-
-> Organize os estudos na sequência utilizada por profissionais de Cyber Security.
-
----
-
-# 📖 Miniguia de Estudos
-
-## O que é Networking?
-
-Networking é o conjunto de tecnologias responsáveis pela comunicação entre computadores, servidores, dispositivos móveis e equipamentos de rede.
-
-Sem Networking:
-
-- não existe Internet;
-- não existe comunicação entre sistemas;
-- não existe Segurança da Informação.
-
----
-
-## Principais Componentes
-
-- Switch
-- Roteador
-- Firewall
-- Access Point
-- Servidores
-- Clientes
-- Modem
-
----
-
-## Modelos de Referência
-
-### Modelo OSI
-
-1. Física
-2. Enlace
-3. Rede
-4. Transporte
-5. Sessão
-6. Apresentação
-7. Aplicação
-
----
-
-### Modelo TCP/IP
-
-- Acesso à Rede
-- Internet
-- Transporte
-- Aplicação
-
----
-
-## Protocolos Importantes
-
-| Protocolo | Função |
-|------------|--------|
-| TCP | Comunicação confiável |
-| UDP | Comunicação rápida |
-| HTTP | Navegação Web |
-| HTTPS | Navegação segura |
-| DNS | Tradução de nomes |
-| DHCP | Distribuição automática de IP |
-| FTP | Transferência de arquivos |
-| SSH | Acesso remoto seguro |
-| ICMP | Diagnóstico de rede |
+- VXLAN
+- SD-WAN
+- SASE
+- TLS 1.3
+- WireGuard
 
 ---
 
 ## Conceitos Fundamentais
 
-- IP
-- Máscara de Rede
-- Gateway
-- DNS
-- MAC Address
-- VLAN
-- NAT
-- VPN
-- Subnetting
-- CIDR
+- Modelo OSI
+- Modelo TCP/IP
+- Endereço MAC
+- Endereço IP
+- Switch
+- Hub
+- Roteador
+- Encapsulamento
+- Comutação
 
 ---
 
-# 📚 Glossário
+## Fluxo de Funcionamento
 
-## IP
-
-Endereço lógico utilizado para identificar dispositivos em uma rede.
-
----
-
-## MAC Address
-
-Endereço físico da placa de rede.
+1. O host envia um quadro.
+2. O Switch identifica o MAC de destino.
+3. O quadro é encaminhado para a porta correta.
+4. Caso o destino seja outra rede, o roteador recebe o pacote.
+5. O roteador determina o melhor caminho até o destino.
 
 ---
 
-## Gateway
+## Boas Práticas
 
-Equipamento responsável por encaminhar o tráfego entre diferentes redes.
-
----
-
-## DNS
-
-Sistema responsável por converter nomes em endereços IP.
+- Planejar a escalabilidade da rede.
+- Utilizar protocolos adequados.
+- Documentar configurações.
+- Monitorar recursos dos equipamentos.
+- Atualizar protocolos de segurança.
 
 ---
 
-## DHCP
+## Vantagens
 
-Servidor responsável por distribuir endereços IP automaticamente.
-
----
-
-## Firewall
-
-Sistema que controla o tráfego de entrada e saída da rede.
+- Alta escalabilidade.
+- Melhor organização.
+- Maior segurança.
+- Melhor desempenho.
 
 ---
 
-## TCP
+## Limitações
 
-Protocolo orientado à conexão que garante entrega dos pacotes.
-
----
-
-## UDP
-
-Protocolo sem conexão utilizado quando velocidade é prioridade.
+- Protocolos complexos exigem maior processamento.
+- Virtualização pode adicionar latência.
+- Equipamentos possuem limitações de hardware.
 
 ---
 
-## VLAN
+## Casos de Uso
 
-Segmentação lógica de uma rede física.
-
----
-
-## VPN
-
-Rede privada virtual utilizada para comunicação segura.
+- Datacenters
+- Empresas
+- Provedores de Internet
+- Ambientes em Nuvem
 
 ---
 
-# 🚀 Prompts Reutilizáveis
+## Erros Comuns
 
-## Para aprender um assunto
-
-> Explique este assunto do nível iniciante até o avançado utilizando exemplos práticos.
-
----
-
-## Para revisão
-
-> Faça um resumo em tópicos destacando apenas os conceitos essenciais.
+- Utilizar hubs em ambientes corporativos.
+- Configurar protocolos inadequados.
+- Não documentar a infraestrutura.
+- Ignorar limites dos equipamentos.
 
 ---
 
-## Para entrevistas
+## Checklist
 
-> Faça perguntas técnicas que costumam aparecer em entrevistas para Analista de Cyber Security.
-
----
-
-## Para exercícios
-
-> Crie 10 questões de múltipla escolha sobre Redes de Computadores com gabarito comentado.
-
----
-
-## Para aprofundamento
-
-> Quais conhecimentos devo dominar antes de estudar o próximo assunto do roadmap?
+- [ ] Entendo o Modelo OSI.
+- [ ] Sei diferenciar TCP e UDP.
+- [ ] Conheço OSPF e BGP.
+- [ ] Sei quando utilizar Switches e Roteadores.
+- [ ] Entendo o funcionamento do VXLAN.
+- [ ] Conheço as tecnologias SD-WAN e SASE.
 
 ---
 
-## Para laboratório
+# 5. Glossário
 
-> Crie um laboratório prático utilizando Packet Tracer ou máquinas virtuais para praticar os conceitos estudados.
-
----
-
-# 📈 Próximos Passos do Roadmap
-
-Após concluir Networking, o plano de estudos seguirá a seguinte sequência:
-
-- Sistemas Operacionais (Windows e Linux)
-- Administração Linux
-- Administração Windows
-- TCP/IP Avançado
-- Segurança de Redes
-- Firewalls
-- Wireshark
-- Active Directory
-- Virtualização
-- Cloud Computing
-- Hardening
-- SIEM
-- Blue Team
-- Red Team
-- Pentest
-- Web Security
-- OWASP Top 10
-- Criptografia
-- Programação para Segurança (Python e Bash)
-- Certificações (Security+, Network+, eJPT, PNPT, CEH, etc.)
+| Conceito | Definição |
+|----------|-----------|
+| OSI | Modelo de referência de sete camadas. |
+| TCP/IP | Modelo utilizado pela Internet. |
+| Switch | Dispositivo da camada de enlace. |
+| Hub | Repetidor de sinais. |
+| Roteador | Equipamento responsável pelo encaminhamento entre redes. |
+| TCP | Protocolo orientado à conexão. |
+| UDP | Protocolo sem conexão. |
+| BGP | Protocolo utilizado entre Sistemas Autônomos. |
+| OSPF | Protocolo de roteamento interno. |
+| VXLAN | Tecnologia de virtualização de redes. |
+| SASE | Arquitetura que integra rede e segurança. |
+| SD-WAN | Tecnologia de gerenciamento inteligente de WANs. |
 
 ---
 
-# ✅ Conclusão
+# 6. Prompts Reutilizáveis
 
-Este caderno temático representa a primeira etapa da minha preparação para ingressar na área de Cyber Security. O foco inicial em Redes de Computadores fornece a base necessária para compreender o funcionamento das comunicações entre dispositivos, protocolos e serviços, conhecimentos indispensáveis para atuar em segurança ofensiva e defensiva.
+## Explicação
 
-A utilização do NotebookLM permitiu organizar diferentes fontes de estudo, comparar conteúdos e consolidar o aprendizado por meio de engenharia de prompts, tornando o processo mais estruturado e eficiente. Este material servirá como referência para futuras revisões e para a continuidade do roadmap de formação em Segurança da Informação.
+- Explique o Modelo OSI utilizando apenas os documentos enviados.
+- Explique o funcionamento do TCP/IP.
+
+## Comparação
+
+- Compare OSPF e BGP.
+- Compare Hub, Switch e Roteador.
+
+## Revisão
+
+- Faça um resumo dos protocolos de transporte.
+- Resuma os principais conceitos de redes.
+
+## Exercícios
+
+- Gere cinco questões sobre Modelo OSI.
+- Crie um exercício envolvendo roteamento.
+
+## Casos de Uso
+
+- Explique quando utilizar VXLAN.
+- Em quais cenários utilizar SD-WAN?
+
+## Flashcards
+
+- Gere flashcards sobre protocolos.
+- Gere flashcards sobre dispositivos de rede.
+
+## Questões
+
+- Elabore questões de nível universitário sobre protocolos.
+- Crie perguntas de verdadeiro ou falso.
+
+## Autoavaliação
+
+- Faça um quiz baseado neste material.
+- Corrija minhas respostas utilizando apenas os documentos enviados.
+
+---
+
+# 7. Referências
+
+Os conteúdos apresentados neste README foram produzidos a partir dos documentos carregados no NotebookLM, destacando-se:
+
+1. Instalador e Reparador de Redes de Computadores (IFPR)
+2. IBM — O que é Rede de Computadores?
+3. BGP vs OSPF — Catchpoint
+4. VXLAN Networking Documentation
+5. SolarWinds — What Are Network Protocols?
+
+---
